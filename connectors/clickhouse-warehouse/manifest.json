@@ -1,0 +1,6 @@
+{
+  "name": "clickhouse-warehouse",
+  "version": "2.1.0",
+  "maintainer": "dmitri.v",
+  "tier": "sink"
+}
