@@ -1,0 +1,6 @@
+{
+  "name": "pagerduty-alerts",
+  "version": "2.0",
+  "maintainer": "omar.h",
+  "tier": "transform"
+}
