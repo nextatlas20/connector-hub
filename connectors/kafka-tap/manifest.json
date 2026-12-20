@@ -1,0 +1,6 @@
+{
+  "name": "kafka-tap",
+  "version": "0.9.3",
+  "maintainer": "omar.h",
+  "tier": "source"
+}
