@@ -1,0 +1,21 @@
+{
+  "quarter": "2026-Q2",
+  "certified": [
+    "clickhouse-warehouse",
+    "google-ads",
+    "kafka-tap",
+    "mysql-cdc",
+    "s3-archive",
+    "stripe-payouts",
+    "zendesk-tickets"
+  ],
+  "incubating": [
+    "bigquery-sink",
+    "csv-enricher",
+    "hubspot-sync",
+    "pagerduty-alerts",
+    "shopify-orders",
+    "slack-notifier",
+    "snowflake-loader"
+  ]
+}
