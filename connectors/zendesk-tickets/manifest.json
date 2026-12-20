@@ -1,0 +1,6 @@
+{
+  "name": "zendesk-tickets",
+  "version": "0.4.7",
+  "maintainer": "nadia.k",
+  "tier": "sink"
+}
