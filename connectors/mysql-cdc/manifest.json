@@ -1,0 +1,6 @@
+{
+  "name": "mysql-cdc",
+  "version": "1.0.2",
+  "maintainer": "sora.t",
+  "tier": "source"
+}
