@@ -1,0 +1,6 @@
+{
+  "name": "bq-sink",
+  "version": "1.2.0",
+  "maintainer": "luca.b",
+  "tier": "sink"
+}
