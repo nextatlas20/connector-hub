@@ -1,0 +1,6 @@
+{
+  "name": "hubspot-sync",
+  "version": "0.8.2",
+  "maintainer": "luca.b",
+  "tier": "sink"
+}
