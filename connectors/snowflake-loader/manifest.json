@@ -1,0 +1,6 @@
+{
+  "name": "snowflake-loader",
+  "version": "2.0.0",
+  "maintainer": "dmitri.v",
+  "tier": "sink"
+}
