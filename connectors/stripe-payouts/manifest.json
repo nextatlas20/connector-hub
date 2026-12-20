@@ -1,0 +1,8 @@
+{
+  "name": "stripe-payouts",
+  "version": "1.4.0",
+  "maintainer": "nadia.k",
+  "tier": "sink",
+  "description": "Finance-owned payout loader",
+  "docs_url": "https://wiki.internal/connectors/stripe-payouts"
+}
