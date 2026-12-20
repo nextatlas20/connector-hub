@@ -1,0 +1,6 @@
+{
+  "name": "csv-enricher",
+  "version": "0.3.1",
+  "maintainer": "priya.rao",
+  "tier": "transform"
+}
